@@ -86,7 +86,7 @@ Ingolf Turban spielt je nach Programm, Räumlichkeiten und Stil folgende
 Violinen: Antonius Stradivarius, 1721 und Martin Schleske op.
 361, 2024 (Boden aus mind. 30'000-jährigem Kauriholz).
 
-[ingolfturban.com](https://www.ingolfturban.com/)
+[ingolfturban.com](https://ingolfturban.com/)
 
 Durch das Klavierspiel der aus Japan stammenden Pianistin __Tomoko
 Sawallisch__, die mit aussergewöhnlicher Feinheit und einem einzigartigen
@@ -115,7 +115,7 @@ Alter von vier Jahren ihren ersten Klavierunterricht von ihrer Mutter
 erhielt, gewann zahlreiche Preise und Auszeichnungen in ihrem Heimatland
 Japan.
 
-[tomokosawallisch.de](https://www.tomokosawallisch.de/)
+[tomokosawallisch.de](https://tomokosawallisch.de/)
 
 **_Dieses Konzert findet in der Kulturkapelle Spiez statt:_**  
 _Kulturkapelle Spiez_  

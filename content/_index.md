@@ -28,7 +28,7 @@ Die junge, sehr erfolgreiche Schweizer Sopranistin Kathrin Hottiger
 gestaltet im Februar mit ihrem Liedpartner Hans Adolfsen ein Programm
 mit dem Titel «Die eigene Stimme finden».
 
-Im März stellt sich die lettische Cellistin Gunta Äbele, die seit vielen Jahren
+Im März stellt sich die lettische Cellistin Gunta Ābele, die seit vielen Jahren
 in der Schweiz lebt und wirkt, mit ihrem Duo- und Ehepartner Giovanni
 Fornasini und einem lettisch-italienischen Programm vor.
 

@@ -5,7 +5,7 @@ publishDate: "2021-12-10T16:00:00+01:00"
 image: "/2027_duo_cello.jpg"
 concertId: "e-dc42quj4f44un3n9fmi0"
 musicians:
-- Gunta Äbele, Violoncello
+- Gunta Ābele, Violoncello
 - Giovanni Fornasini, Klavier
 ---
 
@@ -30,13 +30,7 @@ Thema und Variationen
 
 ## Die Musiker:innen
 
-Die lettische Cellistin Gunta Äbele lebt seit vielen Jahren in der
-Schweiz und wirkt hier als gefragte Solistin, Kammermusikerin und
-Lehrerin. Gemeinsam mit ihrem Duo- und Ehepartner, dem Pianisten
-Giovanni Fornasini, stellt sie ein stimmungsvolles lettisch-italienisches
-Programm vor.
-
-__Gunta Äbele__ wurde 1986 in Riga in eine Musikerfamilie geboren. Sie
+__Gunta Ābele__ wurde 1986 in Riga in eine Musikerfamilie geboren. Sie
 lernte in der Klasse von Prof. Eleonora Testeļeca an der Rigaer
 Emīls-Dārziņš-Musikmittelschule. Ihre Ausbildung setzte sie an der
 Musikakademie Basel bei Professor Ivan Monighetti und Sol Gabetta
@@ -51,7 +45,7 @@ teilgenommen. Abgerundet wurden ihre Erfahrungen durch die Zusammenarbeit
 mit Musikschaffenden von Weltrang wie Gidon Kremer,
 Sergio Azzolini, Gérard Wyss, Sofia Gubaidulina und Pēteris Vasks.
 
-Gunta Äbele ist Gründerin des Kammerorchesters Camerata Basilea
+Gunta Ābele ist Gründerin des Kammerorchesters Camerata Basilea
 und dessen künstlerische Co-Leiterin. 2019 ist ihre Solocello-CD
 Magnificello unter dem Label Skani erschienen. Seit 2021 ist sie stellvertretende
 Solo Cellistin im Orchester Collegium Musicum Basel und
